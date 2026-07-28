@@ -1,0 +1,11 @@
+# output di compilazione
+*.o
+*.elf
+*.img
+build/
+
+# anteprime intermedie (i PNG in doc/ sono versionati)
+*.ppm
+
+# macOS
+.DS_Store

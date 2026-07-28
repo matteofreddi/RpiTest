@@ -1,0 +1,28 @@
+# Raspberry Pi 1 — generatore barre PAL + tono 1 kHz
+# Copiare sulla partizione FAT32 insieme a bootcode.bin, start.elf,
+# fixup.dat e kernel.img
+
+# niente overscan: le barre riempiono esattamente il quadro
+disable_overscan=1
+
+# uscita CVBS in PAL 4:3 (usata quando l'HDMI non e' collegato)
+sdtv_mode=2
+sdtv_aspect=1
+
+# HDMI: modalita' HDMI (non DVI), necessaria per l'audio
+hdmi_drive=2
+
+# Risoluzione HDMI, gruppo CEA. Il programma si adatta da solo a quella
+# che trova, quindi basta cambiare qui:
+#   hdmi_mode=31  -> 1080p50  (consigliata: 50 Hz, coerente col PAL)
+#   hdmi_mode=17  ->  576p50  (stesso raster del CVBS)
+#   hdmi_mode=16  -> 1080p60
+hdmi_group=1
+hdmi_mode=31
+
+# 1920x1080x32 = 8 MB di framebuffer: sui Pi 1 con 256 MB alzare la
+# memoria GPU se il framebuffer non venisse allocato
+#gpu_mem=64
+
+# decommentare per forzare l'uscita CVBS anche con un monitor HDMI collegato
+#hdmi_ignore_hotplug=1
