@@ -177,3 +177,7 @@ documentati nel datasheet pubblico del BCM2835; sono stati ricavati da:
 Il codice di questo progetto è una reimplementazione indipendente: da
 quelle fonti provengono i fatti sull'hardware e la struttura delle
 sequenze, non il testo dei sorgenti.
+
+## Licenza
+
+[MIT](LICENSE) — © 2026 Matteo Freddi.
